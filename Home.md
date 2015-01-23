@@ -26,6 +26,6 @@ This is what it looks like when an upload is in progress.
 
 
 ### 4. Download
-After you upload you'll see the giant zip file you just uploaded and others' files in the bucket. Select the file you want to download and unzip on your desktop. Be sure you have enough disk space other pictures will blow up all over your filesystem!
+You'll see the giant zip file you just uploaded and others' files in the bucket. Select the file you want to download and unzip on your desktop. Be sure you have enough local disk space on your computer!
 
 ![Download](http://isyslabs.net/download.png)
