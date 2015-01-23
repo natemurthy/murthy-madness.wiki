@@ -1,5 +1,7 @@
 # Instructions for murthy cloud
 
+If the text on this page is too small to read, you can zoom into your web browser by holding `Ctrl + Plus-sign ("+")` on Windows or `Command + Plus-sign ("+")` on Mac.
+
 ### 1. Login
 Go to Amazon Web Services. This is what it looks like after you login. Click on the S3 link.
 
