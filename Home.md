@@ -1,7 +1,7 @@
 # Instructions for murthy cloud
 
 ### 1. Login
-AWS link, click on S3
+AWS link, this is what it looks like after you login. Click on S3 link
 
 ### 2. Open bucket
 Click on the "murthy-madness" bucket. This holds all our picture and video files.
