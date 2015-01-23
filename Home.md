@@ -6,7 +6,7 @@ Go to Amazon Web Services. This is what it looks like after you login. Click on 
 ![Click on S3 Link](http://isyslabs.net/click-s3.png)
 
 ### 2. Open bucket
-Click on the "murthy-madness" bucket. This holds all our picture and video files.
+Then click on the "murthy-madness" bucket. This holds all our picture and video files.
 
 ![Bucket](http://isyslabs.net/bucket.png)
 
@@ -21,4 +21,4 @@ This is what it looks like when an upload is in progress.
 ![Upload in progress](http://isyslabs.net/marla-s3.png)
 
 ### 4. Download
-After you upload you'll see the giant zip file you just uploaded and others' files in the bucket. Select the file you want to download and uncompress on you desktop.
+After you upload you'll see the giant zip file you just uploaded and others' files in the bucket. Select the file you want to download and uncompress on your desktop.
