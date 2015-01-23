@@ -3,7 +3,7 @@
 If the text on this page is too small to read, you can zoom into these instructions by holding `Ctrl + "=" (equals sign)` on Windows or `Command + "=" (equals sign)` on Mac in your web browser.
 
 ### 1. Login
-Go to Amazon Web Services. This is what it looks like after you login. Click on the S3 link.
+Go to Amazon Web Services. This is what it looks like after you login. Click on the link labelled "S3 - Scalabale Storage in the Cloud."
 
 ![Click on S3 Link](http://isyslabs.net/click-s3.png)
 
